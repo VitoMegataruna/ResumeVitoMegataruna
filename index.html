@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resume dan portofolio Vito Megataruna — Profesional TI, Front-End Developer, IT Project Manager.">
+    <meta property="og:title" content="Vito Megataruna — Resume & Portofolio">
+    <meta property="og:description" content="Resume dan portofolio Vito Megataruna — Profesional TI, Front-End Developer, IT Project Manager.">
+    <meta property="og:type" content="website">
+    <title>Vito Megataruna — Resume &amp; Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #020617; /* slate-950 — prevents white flash between sections */
+        overflow-x: hidden;
+      }
+      .active-nav {
+        color: rgb(129 140 248);
+        border-bottom: 2px solid rgb(129 140 248);
+        padding-bottom: 2px;
+      }
+    </style>
+</head>
+<body>
+  <nav id="navbar" class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-sm border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex justify-between items-center h-16">
+      <span class="font-bold text-white text-lg tracking-tight">Vito Megataruna</span>
+      <ul class="hidden md:flex items-center gap-6">
+        <li><a href="#profil" class="nav-link text-slate-300 hover:text-white text-sm font-medium transition-colors">Profil</a></li>
+        <li><a href="#pengalaman" class="nav-link text-slate-300 hover:text-white text-sm font-medium transition-colors">Pengalaman</a></li>
+        <li><a href="#proyek" class="nav-link text-slate-300 hover:text-white text-sm font-medium transition-colors">Proyek</a></li>
+        <li><a href="#pendidikan" class="nav-link text-slate-300 hover:text-white text-sm font-medium transition-colors">Pendidikan</a></li>
+        <li><a href="#aktivitas" class="nav-link text-slate-300 hover:text-white text-sm font-medium transition-colors">Aktivitas</a></li>
+      </ul>
+      <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white p-2 rounded-md transition-colors" aria-label="Buka menu navigasi">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-900">
+      <ul class="flex flex-col py-2 px-4 gap-1">
+        <li><a href="#profil" class="nav-link block py-2 text-slate-300 hover:text-white text-sm font-medium transition-colors">Profil</a></li>
+        <li><a href="#pengalaman" class="nav-link block py-2 text-slate-300 hover:text-white text-sm font-medium transition-colors">Pengalaman</a></li>
+        <li><a href="#proyek" class="nav-link block py-2 text-slate-300 hover:text-white text-sm font-medium transition-colors">Proyek</a></li>
+        <li><a href="#pendidikan" class="nav-link block py-2 text-slate-300 hover:text-white text-sm font-medium transition-colors">Pendidikan</a></li>
+        <li><a href="#aktivitas" class="nav-link block py-2 text-slate-300 hover:text-white text-sm font-medium transition-colors">Aktivitas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 py-24 md:py-32">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col items-center text-center">
+
+      <!-- 3.2 Name heading -->
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-wide">VITO MEGATARUNA</h1>
+
+      <!-- 3.3 Tagline -->
+      <p class="text-slate-300 text-lg md:text-xl mt-3">Profesional TI · Front-End Developer · IT Project Manager</p>
+
+      <!-- 3.4 Contact links row -->
+      <div class="flex flex-wrap justify-center gap-4 mt-8">
+        <a href="tel:+6285647987710" class="flex items-center gap-2 text-slate-300 hover:text-indigo-400 transition-colors text-sm">
+          <i class="fas fa-phone"></i> +62-856-4798-7710
+        </a>
+        <a href="mailto:sivito1407@gmail.com" class="flex items-center gap-2 text-slate-300 hover:text-indigo-400 transition-colors text-sm">
+          <i class="fas fa-envelope"></i> sivito1407@gmail.com
+        </a>
+        <a href="https://github.com/VitoMegataruna" target="_blank" rel="noopener" class="flex items-center gap-2 text-slate-300 hover:text-indigo-400 transition-colors text-sm" aria-label="GitHub Vito Megataruna">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/vito-megataruna" target="_blank" rel="noopener" class="flex items-center gap-2 text-slate-300 hover:text-indigo-400 transition-colors text-sm" aria-label="LinkedIn Vito Megataruna">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://vito-portofilio.example.com" target="_blank" rel="noopener" class="flex items-center gap-2 text-slate-300 hover:text-indigo-400 transition-colors text-sm" aria-label="Portofolio Vito Megataruna">
+          <i class="fas fa-globe"></i> Portofolio
+        </a>
+      </div>
+
+      <!-- 3.5 CTA button -->
+      <!-- TODO: ganti dengan URL PDF resume -->
+      <a href="#" class="mt-8 inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-2.5 rounded-full text-sm font-medium transition-colors">
+        <i class="fas fa-file-pdf"></i> Lihat Resume PDF
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Profil & Keahlian Section -->
+  <section id="profil" class="bg-slate-950 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-indigo-400 mb-8 pb-3 border-b border-slate-700">Profil</h2>
+
+      <p class="text-slate-300 leading-relaxed mb-8">
+        Profesional di bidang teknologi informasi dengan pengalaman dalam pengembangan sistem informasi, manajemen proyek teknologi, dan pengembangan media pembelajaran interaktif. Lulusan S-1 Informatika Universitas Jenderal Soedirman dengan IPK 3,72. Pernah memimpin tim pengembang pada proyek marketplace berbasis web dan mobile serta memiliki pengalaman mengembangkan aplikasi secara full-stack dengan fokus pada antarmuka dan pengalaman pengguna. Memiliki ketertarikan pada bidang penulisan, pembuatan konten digital, dan video editing sebagai sarana menggabungkan teknologi dengan penyampaian informasi yang efektif.
+      </p>
+
+      <div class="mb-6">
+        <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">Keahlian</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1 text-sm">Front-End Development</span>
+          <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1 text-sm">IT Project Management</span>
+          <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1 text-sm">Database Management</span>
+          <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1 text-sm">Pengembangan Media Pembelajaran Interaktif</span>
+          <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1 text-sm">Video Editing</span>
+          <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1 text-sm">Script Writing</span>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-3">Tools</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">NextJS</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">Laravel</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">React</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">Tailwind CSS</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">MySQL</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">Git</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">Scratch</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">Aplikasi Office</span>
+          <span class="bg-cyan-900/50 text-cyan-300 border border-cyan-700 rounded-full px-3 py-1 text-sm">CapCut</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pengalaman Profesional Section -->
+  <section id="pengalaman" class="bg-slate-900 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-indigo-400 mb-10 pb-3 border-b border-slate-700">Pengalaman Profesional</h2>
+      <div class="relative pl-8 border-l-2 border-indigo-700/40 space-y-10">
+
+        <!-- Card 1: Pengembang Media Pembelajaran Interaktif -->
+        <div class="relative">
+          <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-indigo-500 border-2 border-slate-900"></div>
+          <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-indigo-600/50 transition-colors">
+            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-2">
+              <h3 class="text-white font-semibold text-lg">Pengembang Media Pembelajaran Interaktif</h3>
+              <span class="text-slate-400 text-sm shrink-0">Sep 2026 – Nov 2026</span>
+            </div>
+            <p class="text-indigo-400 text-sm font-medium mb-3">Research Assistant · Remote</p>
+            <p class="text-slate-300 text-sm mb-4">Mengembangkan media pembelajaran interaktif berbasis gamifikasi (Scratch) untuk mata pelajaran Matematika kelas VIII sebagai sarana pembelajaran dan evaluasi siswa.</p>
+            <ul class="space-y-1.5">
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Mengimplementasikan sistem navigasi multi-halaman, materi interaktif, kuis, dan mini game edukatif.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Membuat aset visual, sprite, animasi, dan elemen antarmuka pengguna.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Mengimplementasikan mekanisme manajemen status, penilaian, dan navigasi pembelajaran.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2: IT Project Manager – AdainAcara -->
+        <div class="relative">
+          <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-indigo-500 border-2 border-slate-900"></div>
+          <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-indigo-600/50 transition-colors">
+            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-2">
+              <h3 class="text-white font-semibold text-lg">IT Project Manager</h3>
+              <span class="text-slate-400 text-sm shrink-0">Jul 2025 – Jun 2026</span>
+            </div>
+            <p class="text-indigo-400 text-sm font-medium mb-3">AdainAcara · Remote</p>
+            <p class="text-slate-300 text-sm mb-4">AdainAcara adalah suatu proyek start-up yang mengembangkan aplikasi marketplace untuk vendor acara berbasis web dan mobile. Memimpin tim pengembang pada divisi Front-End, Back-End, dan Mobile.</p>
+            <ul class="space-y-1.5">
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Mengelola timeline proyek dan memastikan target tercapai.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Mendukung pengembangan aplikasi mobile hingga dipublikasikan di Play Store.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Menyusun dokumentasi teknis untuk tim dan stakeholder.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Berkomunikasi dengan stakeholder terkait kebutuhan fitur dan progres.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 3: IT Support Magang – PT. Ethos Kreatif Indonesia -->
+        <div class="relative">
+          <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-indigo-500 border-2 border-slate-900"></div>
+          <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-indigo-600/50 transition-colors">
+            <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 mb-2">
+              <h3 class="text-white font-semibold text-lg">IT Support – Magang Akademik</h3>
+              <span class="text-slate-400 text-sm shrink-0">Jul 2023 – Agu 2023</span>
+            </div>
+            <p class="text-indigo-400 text-sm font-medium mb-3">PT. Ethos Kreatif Indonesia · Cilacap</p>
+            <p class="text-slate-300 text-sm mb-4">Magang sebagai bagian dari kewajiban akademik saat kuliah, dengan peran mendukung operasional IT.</p>
+            <ul class="space-y-1.5">
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Membantu pengelolaan akun whitelist untuk platform Meta dan Google yang digunakan dalam digital marketing.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Mendukung administrasi teknis terkait akses akun dan sistem.</li>
+              <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-1">▸</span> Memahami alur kerja dasar IT Support dalam lingkungan perusahaan.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyek Section -->
+  <section id="proyek" class="bg-slate-950 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-indigo-400 mb-10 pb-3 border-b border-slate-700">Proyek</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Card 1: My Peak of The Week -->
+        <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-indigo-500 hover:-translate-y-1 transition-all duration-200 flex flex-col">
+          <div class="flex justify-between items-start gap-2 mb-2">
+            <h3 class="text-white font-semibold text-lg">My Peak of The Week</h3>
+            <span class="text-slate-400 text-xs shrink-0">Agu 2026 – Sekarang</span>
+          </div>
+          <p class="text-slate-300 text-sm mb-4 flex-grow">Serial video pendek yang mengulas lagu pilihan secara mingguan dan dipublikasikan melalui TikTok serta Instagram sebagai sarana pengembangan kemampuan content creation dan visual storytelling.</p>
+          <ul class="space-y-1 mb-5">
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Melakukan kurasi materi konten serta perencanaan publikasi berkala.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Merancang struktur narasi dan menulis naskah video.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Mengedit dan memproduksi video vertikal menggunakan CapCut Desktop.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-auto">
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">CapCut</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">TikTok</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">Instagram</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Arpa -->
+        <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-indigo-500 hover:-translate-y-1 transition-all duration-200 flex flex-col">
+          <div class="flex justify-between items-start gap-2 mb-2">
+            <h3 class="text-white font-semibold text-lg">Arpa</h3>
+            <span class="text-slate-400 text-xs shrink-0">Jan 2024 – Jun 2025</span>
+          </div>
+          <p class="text-slate-400 text-sm italic mb-2">Sistem Informasi Data UMKM dan BUM Desa</p>
+          <p class="text-slate-300 text-sm mb-4 flex-grow">Proyek tugas akhir yang berfungsi untuk mendata UMKM dan BUMDesa, serta menghasilkan laporan dalam format PDF dan Excel.</p>
+          <ul class="space-y-1 mb-5">
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Dikembangkan secara full-stack menggunakan Laravel 10.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Didukung dengan Tailwind CSS dan library Flowbite CSS untuk antarmuka.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Fitur utama: input data UMKM/BUMDesa, ekstraksi laporan ke PDF &amp; Excel.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-auto">
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">Laravel</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">Tailwind CSS</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">MySQL</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Pinta -->
+        <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-indigo-500 hover:-translate-y-1 transition-all duration-200 flex flex-col">
+          <div class="flex justify-between items-start gap-2 mb-2">
+            <h3 class="text-white font-semibold text-lg">Pinta</h3>
+            <span class="text-slate-400 text-xs shrink-0">Jul 2023 – Des 2023</span>
+          </div>
+          <p class="text-slate-400 text-sm italic mb-2">Sistem Informasi Request Akun Whitelist</p>
+          <p class="text-slate-300 text-sm mb-4 flex-grow">Proyek akademik yang dikembangkan sebagai solusi atas masalah yang ditemukan saat magang di Ethos. Sistem ini berfungsi untuk pengajuan dan pencatatan keluhan terkait akun whitelist.</p>
+          <ul class="space-y-1 mb-5">
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Fitur utama: pengajuan keluhan, pencatatan request, ekstraksi laporan ke PDF &amp; Excel.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Notifikasi otomatis via WhatsApp menggunakan Twilio API.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-emerald-400 mt-0.5">▸</span> Dikembangkan secara fullstack dengan Laravel, Tailwind CSS, MySQL.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-auto">
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">Laravel</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">Tailwind CSS</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">MySQL</span>
+            <span class="bg-emerald-900/50 text-emerald-300 border border-emerald-700 rounded-full px-2.5 py-0.5 text-xs">Twilio API</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pendidikan Section -->
+  <section id="pendidikan" class="bg-slate-900 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-indigo-400 mb-10 pb-3 border-b border-slate-700">Pendidikan</h2>
+      <div class="max-w-2xl mx-auto">
+        <div class="bg-slate-800 rounded-xl p-8 border border-slate-700">
+          <div class="flex items-start gap-4">
+            <span class="text-4xl">🎓</span>
+            <div>
+              <h3 class="text-white font-bold text-xl mb-1">Universitas Jenderal Soedirman</h3>
+              <p class="text-indigo-400 font-medium mb-3">S-1 Informatika</p>
+              <div class="flex flex-wrap items-center gap-3 text-sm">
+                <span class="bg-indigo-900/50 text-indigo-300 border border-indigo-700 rounded-full px-3 py-1">IPK: 3,72</span>
+                <span class="text-slate-400">Lulus: Juni 2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aktivitas & Minat Section -->
+  <section id="aktivitas" class="bg-slate-950 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-indigo-400 mb-10 pb-3 border-b border-slate-700">Aktivitas &amp; Minat</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Card 1: Paralimpiade -->
+        <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+          <div class="flex items-start gap-3 mb-3">
+            <span class="text-3xl">🏋️</span>
+            <div>
+              <h3 class="text-white font-semibold text-base leading-tight">Pekan Paralimpiade Provinsi Jawa Tengah V Tahun 2026</h3>
+              <p class="text-indigo-400 text-sm font-medium mt-0.5">Para Angkat Berat · Partisipan</p>
+              <p class="text-slate-400 text-xs mt-0.5">November 2026</p>
+            </div>
+          </div>
+          <p class="text-slate-300 text-sm mb-3">Berpartisipasi sebagai atlet cabang olahraga para angkat berat pada kompetisi tingkat provinsi di Jawa Tengah.</p>
+          <ul class="space-y-1.5">
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-0.5">▸</span> Menjalani persiapan latihan secara rutin dan terstruktur.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-0.5">▸</span> Mengembangkan disiplin, konsistensi, dan ketahanan mental.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-0.5">▸</span> Menyeimbangkan aktivitas olahraga dengan pendidikan dan pengembangan profesional.</li>
+          </ul>
+        </div>
+
+        <!-- Card 2: BolakBalik Blog -->
+        <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+          <div class="flex items-start gap-3 mb-3">
+            <span class="text-3xl">✍️</span>
+            <div>
+              <h3 class="text-white font-semibold text-base leading-tight">BolakBalik – Personal Blog</h3>
+              <p class="text-indigo-400 text-sm font-medium mt-0.5">Blogger</p>
+              <p class="text-slate-400 text-xs mt-0.5">2023 – Sekarang</p>
+            </div>
+          </div>
+          <p class="text-slate-300 text-sm mb-3">Blog pribadi yang menjadi wadah untuk menyalurkan minat menulis dan berbagi perspektif mengenai pengembangan diri.</p>
+          <ul class="space-y-1.5">
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-0.5">▸</span> Menulis artikel seputar pengembangan diri dan gaya hidup sehat.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-0.5">▸</span> Mengelola konten secara mandiri menggunakan platform Blogger.</li>
+            <li class="flex items-start gap-2 text-slate-300 text-sm"><span class="text-indigo-400 mt-0.5">▸</span> Melatih keterampilan komunikasi tertulis dan konsistensi publikasi.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 border-t border-slate-700 py-10 text-center">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <!-- Task 9.1: Social links row -->
+      <div class="flex justify-center items-center gap-5 mb-4">
+        <a href="https://github.com/VitoMegataruna" target="_blank" rel="noopener" aria-label="GitHub Vito Megataruna" class="text-slate-400 hover:text-indigo-400 transition-colors text-xl">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/vito-megataruna" target="_blank" rel="noopener" aria-label="LinkedIn Vito Megataruna" class="text-slate-400 hover:text-indigo-400 transition-colors text-xl">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:sivito1407@gmail.com" aria-label="Email Vito Megataruna" class="text-slate-400 hover:text-indigo-400 transition-colors text-xl">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://www.tiktok.com/@vitomegataruna__" target="_blank" rel="noopener" aria-label="TikTok Vito Megataruna" class="text-slate-400 hover:text-indigo-400 transition-colors text-xl">
+          <i class="fab fa-tiktok"></i>
+        </a>
+      </div>
+      <!-- Task 9.2: Copyright line -->
+      <p class="text-slate-500 text-sm">© 2026 Vito Megataruna. Dibuat dengan ❤️ menggunakan Tailwind CSS.</p>
+    </div>
+  </footer>
+
+<script>
+  // Task 10.1 & 10.2: Hamburger menu toggle
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  // Task 10.2: Auto-close mobile menu when a link is clicked
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+  });
+
+  // Task 10.3: Scroll spy — Intersection Observer for active nav state
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => link.classList.remove('active-nav'));
+        const activeLink = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+        if (activeLink) activeLink.classList.add('active-nav');
+      }
+    });
+  }, {
+    threshold: 0.4,
+    rootMargin: '-64px 0px 0px 0px'
+  });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+</body>
+</html>
